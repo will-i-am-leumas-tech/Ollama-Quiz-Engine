@@ -1,0 +1,15 @@
+{
+  "name": "leumas-quiz-engine",
+  "version": "0.1.0",
+  "description": "Local-first quiz engine with Ollama grading and generation.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node tests/schema.test.js && node tests/sdk.test.js && node tests/grading.test.js && node tests/queue.test.js && node tests/fixtures.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

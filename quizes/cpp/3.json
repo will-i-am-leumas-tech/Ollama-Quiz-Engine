@@ -1,0 +1,18 @@
+{
+  "id": "cpp-3",
+  "title": "C++ Classes Intro",
+  "topic": "cpp",
+  "description": "Classes and constructors basics.",
+  "version": 1,
+  "difficulty": "intermediate",
+  "timeLimitMinutes": 15,
+  "passingScore": 70,
+  "grading": { "scale": 100, "strictness": "medium", "allowPartialCredit": true, "semanticMatching": true, "requireReasoning": true, "rubricNotes": "Core OOP basics." },
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "prompt": "What does a constructor do?", "options": ["Deletes objects", "Initializes an object", "Compiles code", "Allocates arrays only"], "correctAnswer": "Initializes an object", "points": 10 },
+    { "id": "q2", "type": "true_false", "prompt": "A class can contain both data and methods.", "correctAnswer": true, "points": 10 },
+    { "id": "q3", "type": "free_response", "prompt": "What is a class in C++?", "sampleAnswer": "A class is a user-defined type that groups data and functions together.", "points": 15 },
+    { "id": "q4", "type": "short_code", "prompt": "Write a minimal Person class with a public name string field.", "sampleAnswer": "class Person { public: std::string name; };", "points": 20 }
+  ],
+  "metadata": { "createdBy": "system", "createdAt": "2026-04-18T00:00:00.000Z", "tags": ["cpp", "classes"] }
+}

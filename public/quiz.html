@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Quiz | Leumas Quiz Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="nav-container"></div>
+    
+    <div class="app-container">
+        <div id="quiz-player" class="quiz-take-layout" style="display: none;">
+            <main>
+                <div id="questions-flow">
+                    <!-- Questions will be injected here -->
+                </div>
+                
+                <div class="panel mt-lg flex-between">
+                    <p class="muted">Make sure to review your answers before submitting.</p>
+                    <button id="submit-quiz-btn" style="padding: 12px 32px; font-size: 1.1rem;">Submit Quiz</button>
+                </div>
+            </main>
+
+            <aside>
+                <div class="panel sticky" style="position: sticky; top: 100px;">
+                    <h2 id="quiz-title">Loading...</h2>
+                    <p id="quiz-desc" class="muted mb-md"></p>
+                    
+                    <hr class="mb-md" style="opacity: 0.1;">
+                    
+                    <div class="form-group">
+                        <label>Progress</label>
+                        <div style="height: 8px; background: var(--bg-elevated); border-radius: 4px; overflow: hidden; margin-top: 8px;">
+                            <div id="progress-bar" style="width: 0%; height: 100%; background: var(--accent); transition: var(--transition);"></div>
+                        </div>
+                        <div class="flex-between mt-sm muted" style="font-size: 0.8rem;">
+                            <span id="progress-text">0 / 0 answered</span>
+                            <span id="progress-percent">0%</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-lg">
+                        <div class="flex-between muted mb-sm">
+                            <span>Topic</span>
+                            <span id="stat-topic" class="badge badge-accent">-</span>
+                        </div>
+                        <div class="flex-between muted mb-sm">
+                            <span>Difficulty</span>
+                            <span id="stat-difficulty" class="badge badge-accent">-</span>
+                        </div>
+                        <div class="flex-between muted mb-sm">
+                            <span>Passing Score</span>
+                            <span id="stat-passing" class="badge badge-accent">-</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+
+        <div id="result-view" style="display: none;">
+            <!-- Results will be injected here -->
+        </div>
+
+        <div id="loading-view">
+            <!-- Loading or error -->
+        </div>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>

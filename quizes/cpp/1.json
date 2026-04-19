@@ -1,0 +1,18 @@
+{
+  "id": "cpp-1",
+  "title": "C++ Basics 1",
+  "topic": "cpp",
+  "description": "Types and variables.",
+  "version": 1,
+  "difficulty": "beginner",
+  "timeLimitMinutes": 10,
+  "passingScore": 70,
+  "grading": { "scale": 100, "strictness": "medium", "allowPartialCredit": true, "semanticMatching": true, "requireReasoning": false, "rubricNotes": "Intro C++ understanding." },
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "prompt": "Which type stores whole numbers?", "options": ["int", "float", "bool", "char*"], "correctAnswer": "int", "points": 10 },
+    { "id": "q2", "type": "true_false", "prompt": "C++ statements often end with a semicolon.", "correctAnswer": true, "points": 10 },
+    { "id": "q3", "type": "free_response", "prompt": "What is a variable in C++?", "sampleAnswer": "A variable is a named storage location that holds data of a specific type.", "points": 15 },
+    { "id": "q4", "type": "short_code", "prompt": "Write code to declare an integer age with value 25.", "sampleAnswer": "int age = 25;", "points": 20 }
+  ],
+  "metadata": { "createdBy": "system", "createdAt": "2026-04-18T00:00:00.000Z", "tags": ["cpp", "basics"] }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create & Edit | Leumas Quiz Engine</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="nav-container"></div>
+    
+    <div class="app-container">
+        <header class="mb-lg">
+            <h1>Create & Edit</h1>
+            <p class="muted">Generate new quizzes or build them manually</p>
+        </header>
+
+        <div class="grid" style="grid-template-columns: 1fr 1fr; align-items: start;">
+            <!-- Generation Panel -->
+            <section class="panel">
+                <h3 class="mb-md">Generate with AI</h3>
+                <form id="generate-form">
+                    <div class="form-group">
+                        <label>Topic</label>
+                        <input name="topic" placeholder="e.g., JavaScript Promises, React Hooks" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Language/Bucket</label>
+                        <input name="language" placeholder="e.g., js, python, cpp" required>
+                    </div>
+                    <div class="grid" style="grid-template-columns: 1fr 1fr; gap: var(--spacing-sm);">
+                        <div class="form-group">
+                            <label>Difficulty</label>
+                            <select name="difficulty">
+                                <option value="beginner">Beginner</option>
+                                <option value="intermediate">Intermediate</option>
+                                <option value="advanced">Advanced</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Count</label>
+                            <input type="number" name="questionCount" value="5" min="1" max="20">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Question Types (comma separated)</label>
+                        <input name="types" placeholder="multiple_choice, free_response">
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="save" checked style="width: auto; margin-right: 8px;">
+                            Save to library automatically
+                        </label>
+                    </div>
+                    <button type="submit" id="generate-btn" style="width: 100%;">Generate Quiz</button>
+                </form>
+                <div id="generate-status" class="mt-md muted"></div>
+            </section>
+
+            <!-- Manual Editor Panel -->
+            <section class="panel">
+                <div class="flex-between mb-md">
+                    <h3>Quiz Editor</h3>
+                    <div id="edit-mode-badge"></div>
+                </div>
+                <form id="quiz-editor-form">
+                    <div class="form-group">
+                        <label>Title</label>
+                        <input name="title" placeholder="Quiz Title" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Description</label>
+                        <textarea name="description" rows="2" placeholder="Brief description..."></textarea>
+                    </div>
+                    <div class="grid" style="grid-template-columns: 1fr 1fr; gap: var(--spacing-sm);">
+                        <div class="form-group">
+                            <label>Topic Bucket</label>
+                            <input name="topic" placeholder="js" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Passing Score (%)</label>
+                            <input type="number" name="passingScore" value="70" min="0" max="100">
+                        </div>
+                    </div>
+                    
+                    <div id="questions-container">
+                        <h4 class="mb-sm">Questions</h4>
+                        <div id="questions-list" class="mb-md">
+                            <div class="muted" style="text-align: center; padding: var(--spacing-md); border: 1px dashed var(--border); border-radius: var(--radius-sm);">
+                                Questions will appear here
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex-between gap-sm">
+                        <button type="button" id="add-question-btn" class="outline" style="flex: 1;">Add Question</button>
+                        <button type="submit" id="save-quiz-btn" style="flex: 1;">Save Quiz</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+        
+        <section class="panel mt-lg">
+            <h3>Raw JSON Preview</h3>
+            <pre id="json-preview" style="background: var(--bg-elevated); padding: var(--spacing-md); border-radius: var(--radius-sm); font-size: 0.8rem; overflow: auto; max-height: 300px; border: 1px solid var(--border); margin-top: var(--spacing-md);">{}</pre>
+        </section>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/state.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/create.js"></script>
+</body>
+</html>

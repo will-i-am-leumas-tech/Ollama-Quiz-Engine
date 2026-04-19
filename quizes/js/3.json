@@ -1,0 +1,18 @@
+{
+  "id": "js-3",
+  "title": "JavaScript Closures Intro",
+  "topic": "js",
+  "description": "Scope and closures basics.",
+  "version": 1,
+  "difficulty": "intermediate",
+  "timeLimitMinutes": 15,
+  "passingScore": 70,
+  "grading": { "scale": 100, "strictness": "medium", "allowPartialCredit": true, "semanticMatching": true, "requireReasoning": true, "rubricNotes": "Look for scope retention." },
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "prompt": "A closure allows a function to access what?", "options": ["Only global variables", "Its lexical scope", "Only this", "Only DOM nodes"], "correctAnswer": "Its lexical scope", "points": 10 },
+    { "id": "q2", "type": "multi_select", "prompt": "Closures are useful for which patterns?", "options": ["data hiding", "factory functions", "turning arrays into integers", "counters"], "correctAnswer": ["data hiding", "factory functions", "counters"], "points": 15 },
+    { "id": "q3", "type": "free_response", "prompt": "Explain a closure in your own words.", "sampleAnswer": "A closure happens when a function keeps access to variables from its outer scope even after the outer function has finished.", "points": 15 },
+    { "id": "q4", "type": "short_code", "prompt": "Write a simple counter closure example.", "sampleAnswer": "function makeCounter(){ let count = 0; return function(){ count++; return count; }; }", "points": 20 }
+  ],
+  "metadata": { "createdBy": "system", "createdAt": "2026-04-18T00:00:00.000Z", "tags": ["javascript", "closures"] }
+}

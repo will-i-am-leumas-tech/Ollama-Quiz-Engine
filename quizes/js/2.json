@@ -1,0 +1,18 @@
+{
+  "id": "js-2",
+  "title": "JavaScript Functions",
+  "topic": "js",
+  "description": "Functions and return values.",
+  "version": 1,
+  "difficulty": "beginner",
+  "timeLimitMinutes": 12,
+  "passingScore": 70,
+  "grading": { "scale": 100, "strictness": "medium", "allowPartialCredit": true, "semanticMatching": true, "requireReasoning": false, "rubricNotes": "Focus on core understanding." },
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "prompt": "What keyword returns a value from a function?", "options": ["yield", "return", "send", "break"], "correctAnswer": "return", "points": 10 },
+    { "id": "q2", "type": "true_false", "prompt": "A function can accept parameters.", "correctAnswer": true, "points": 10 },
+    { "id": "q3", "type": "free_response", "prompt": "What does a function do?", "sampleAnswer": "A function groups reusable code that can perform a task and optionally return a value.", "points": 15 },
+    { "id": "q4", "type": "short_code", "prompt": "Write a function named add that returns a + b.", "sampleAnswer": "function add(a, b) { return a + b; }", "points": 20 }
+  ],
+  "metadata": { "createdBy": "system", "createdAt": "2026-04-18T00:00:00.000Z", "tags": ["javascript", "functions"] }
+}

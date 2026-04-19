@@ -1,0 +1,25 @@
+{
+  "id": "js-1",
+  "title": "JavaScript Basics 1",
+  "topic": "js",
+  "description": "Variables, types, and arrays.",
+  "version": 1,
+  "difficulty": "beginner",
+  "timeLimitMinutes": 10,
+  "passingScore": 70,
+  "grading": {
+    "scale": 100,
+    "strictness": "medium",
+    "allowPartialCredit": true,
+    "semanticMatching": true,
+    "requireReasoning": false,
+    "rubricNotes": "Accept equivalent beginner phrasing."
+  },
+  "questions": [
+    { "id": "q1", "type": "multiple_choice", "prompt": "Which keyword is block scoped?", "options": ["var", "let", "macro", "dyn"], "correctAnswer": "let", "points": 10 },
+    { "id": "q2", "type": "multi_select", "prompt": "Which are primitive types?", "options": ["string", "number", "class", "boolean"], "correctAnswer": ["string", "number", "boolean"], "points": 15 },
+    { "id": "q3", "type": "free_response", "prompt": "What is an array in JavaScript?", "sampleAnswer": "An array is an ordered list-like structure used to store multiple values.", "points": 15, "gradingHint": "Accept explanations that mention multiple values or ordered collection." },
+    { "id": "q4", "type": "short_code", "prompt": "Write code to create an array named nums with 1, 2, 3.", "sampleAnswer": "const nums = [1, 2, 3];", "points": 20, "gradingHint": "Accept let or const." }
+  ],
+  "metadata": { "createdBy": "system", "createdAt": "2026-04-18T00:00:00.000Z", "tags": ["javascript", "basics"] }
+}
